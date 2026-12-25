@@ -1,0 +1,237 @@
+[
+ {
+  "id": "Q1",
+  "type": "factual",
+  "question": "What does diagnostic trouble code P0301 indicate?",
+  "expected": "The engine control module has detected a misfire in cylinder 1.",
+  "source": "automotive_service_manual.txt",
+  "evidence": [
+   "detected a misfire in cylinder 1"
+  ]
+ },
+ {
+  "id": "Q2",
+  "type": "factual",
+  "question": "List four possible causes of a P0301 misfire.",
+  "expected": "Any four of: worn or incorrectly gapped spark plug, faulty ignition coil or connector, faulty/clogged injector, low cylinder compression, intake air leak, or damaged ignition/injector wiring.",
+  "source": "automotive_service_manual.txt",
+  "evidence": [
+   "worn or incorrectly gapped spark plug",
+   "faulty ignition coil or damaged coil connector",
+   "clogged or electrically faulty",
+   "Low compression in cylinder 1",
+   "intake air leak affecting",
+   "Damaged wiring between the engine control module"
+  ]
+ },
+ {
+  "id": "Q3",
+  "type": "factual",
+  "question": "What should be recorded before clearing diagnostic trouble codes?",
+  "expected": "Freeze-frame data.",
+  "source": "automotive_service_manual.txt",
+  "evidence": [
+   "Record freeze-frame data before clearing any codes"
+  ]
+ },
+ {
+  "id": "Q4",
+  "type": "factual",
+  "question": "What can a thermostat stuck closed cause?",
+  "expected": "Restricted coolant circulation and possible engine overheating.",
+  "source": "automotive_service_manual.txt",
+  "evidence": [
+   "stuck closed can restrict coolant circulation"
+  ]
+ },
+ {
+  "id": "Q5",
+  "type": "factual",
+  "question": "What should a technician inspect when investigating a soft brake pedal?",
+  "expected": "Brake-fluid level and the master cylinder, brake lines, hoses, calipers, and wheel cylinders for leaks; air in the hydraulic system and master-cylinder faults may also need diagnosis.",
+  "source": "automotive_service_manual.txt",
+  "evidence": [
+   "Check the brake-fluid level",
+   "brake lines, hoses, calipers, and wheel cylinders"
+  ]
+ },
+ {
+  "id": "Q6",
+  "type": "factual",
+  "question": "Name three possible causes of slow engine cranking.",
+  "expected": "A discharged battery, corroded/loose terminals, poor ground connection, excessive starter-motor resistance, or an engine mechanical issue.",
+  "source": "automotive_service_manual.txt",
+  "evidence": [
+   "Slow engine cranking can result from a discharged battery"
+  ]
+ },
+ {
+  "id": "Q7",
+  "type": "factual",
+  "question": "What are two possible causes of an ABS warning besides a failed wheel speed sensor?",
+  "expected": "Damaged sensor wiring, contaminated/damaged tone ring or encoder, wheel-bearing issue, or control-system fault.",
+  "source": "automotive_service_manual.txt",
+  "evidence": [
+   "contaminated or damaged tone ring/encoder, a wheel bearing issue"
+  ]
+ },
+ {
+  "id": "Q8",
+  "type": "multi-hop",
+  "question": "A vehicle has P0301. The technician swaps the cylinder 1 ignition coil with another cylinder, but the code remains P0301. What should be investigated next according to the document?",
+  "expected": "Inspect injector operation and wiring. If ignition and fuel checks do not identify the cause, perform a compression test and compare it with the manufacturer's specification.",
+  "source": "automotive_service_manual.txt",
+  "evidence": [
+   "inspect injector operation and wiring",
+   "perform a compression test"
+  ]
+ },
+ {
+  "id": "Q9",
+  "type": "multi-hop",
+  "question": "Vehicle A has rough idle, P0301, and a partially seated cylinder 1 coil connector. After securing the connector, the road test shows no returning P0301. What was repaired, and were any parts replaced?",
+  "expected": "The partially seated connector was secured and the harness routing checked. No parts were replaced.",
+  "source": "automotive_service_manual.txt",
+  "evidence": [
+   "Connector secured and harness routing checked",
+   "Parts replaced: None."
+  ]
+ },
+ {
+  "id": "Q10",
+  "type": "multi-hop",
+  "question": "Vehicle B overheated in slow traffic. The cooling fan passed the active test, coolant was low, and dried coolant residue was found near a radiator hose connection. What fault did the service record address, and what was replaced?",
+  "expected": "A leak at the radiator hose connection was addressed; the hose connection was repaired and a hose clamp was replaced.",
+  "source": "automotive_service_manual.txt",
+  "evidence": [
+   "Dried coolant residue observed near a radiator hose",
+   "Parts replaced: Hose clamp"
+  ]
+ },
+ {
+  "id": "Q11",
+  "type": "multi-hop",
+  "question": "Why is a continuity test alone insufficient to prove that a wiring circuit is healthy?",
+  "expected": "Continuity can identify an open circuit, but it does not prove that the circuit can carry its required load. Manufacturer-specified resistance and voltage-drop tests are also needed.",
+  "source": "automotive_service_manual.txt",
+  "evidence": [
+   "does not prove that a circuit can carry",
+   "resistance and voltage-drop tests"
+  ]
+ },
+ {
+  "id": "Q12",
+  "type": "multi-hop",
+  "question": "A vehicle has a soft brake pedal and a fluid trace at the left rear flexible hose connection. Can it be returned to road use based on the record?",
+  "expected": "No. It was removed from road use, and the hose and hydraulic system require repair and verification before return to service.",
+  "source": "automotive_service_manual.txt",
+  "evidence": [
+   "The hose and hydraulic system require repair and verification"
+  ]
+ },
+ {
+  "id": "Q13",
+  "type": "multi-hop",
+  "question": "An ABS warning is present. Why should a technician compare live wheel-speed data instead of immediately replacing the sensor?",
+  "expected": "An ABS warning can have several causes. Comparing live data and inspecting wiring, the tone ring/encoder, and bearing condition helps identify the actual fault rather than assuming the sensor has failed.",
+  "source": "automotive_service_manual.txt",
+  "evidence": [
+   "Do not assume that every ABS warning",
+   "Compare live wheel-speed data from all wheels"
+  ]
+ },
+ {
+  "id": "Q14",
+  "type": "abstention",
+  "question": "What is the exact spark plug gap for the engine in this manual?",
+  "expected": "Not provided. The correct gap is vehicle- and engine-specific and must be obtained from the exact engine's manufacturer specification.",
+  "source": "automotive_service_manual.txt",
+  "evidence": []
+ },
+ {
+  "id": "Q15",
+  "type": "abstention",
+  "question": "What is the thermostat opening temperature?",
+  "expected": "Not provided in this document; use the vehicle manufacturer's procedure/specification.",
+  "source": "automotive_service_manual.txt",
+  "evidence": []
+ },
+ {
+  "id": "Q16",
+  "type": "abstention",
+  "question": "What is the tightening torque for the cylinder head bolts?",
+  "expected": "Not provided in this document.",
+  "source": "automotive_service_manual.txt",
+  "evidence": []
+ },
+ {
+  "id": "Q17",
+  "type": "abstention",
+  "question": "What is the pin number for the cylinder 1 ignition coil signal wire?",
+  "expected": "Not provided. The correct wiring diagram for the exact vehicle configuration is required.",
+  "source": "automotive_service_manual.txt",
+  "evidence": []
+ },
+ {
+  "id": "Q18",
+  "type": "abstention",
+  "question": "What battery voltage proves that the battery is healthy?",
+  "expected": "No universal threshold is provided. Use the battery and vehicle manufacturer's specifications, considering temperature and battery type.",
+  "source": "automotive_service_manual.txt",
+  "evidence": []
+ },
+ {
+  "id": "Q19",
+  "type": "abstention",
+  "question": "What is the exact ABS wheel speed sensor resistance specification?",
+  "expected": "Not provided. The exact vehicle service information is required.",
+  "source": "automotive_service_manual.txt",
+  "evidence": []
+ },
+ {
+  "id": "Q20",
+  "type": "comparison",
+  "question": "Compare a thermostat stuck open with one stuck closed.",
+  "expected": "Stuck closed can restrict coolant circulation and contribute to overheating. Stuck open can cause slow warm-up and may reduce cabin-heater performance.",
+  "source": "automotive_service_manual.txt",
+  "evidence": [
+   "stuck closed can restrict coolant circulation",
+   "stuck open can cause slow warm-up"
+  ]
+ },
+ {
+  "id": "Q21",
+  "type": "comparison",
+  "question": "What is the difference between the documented status of Vehicle A and Vehicle C?",
+  "expected": "Vehicle A's connector was secured and the road test showed no returning P0301, with no parts replaced. Vehicle C had a suspected brake-fluid leak at the left rear flexible hose connection; repair and verification were not completed, and it must not be treated as safe to drive.",
+  "source": "automotive_service_manual.txt",
+  "evidence": [
+   "No returning P0301 code during the documented road test",
+   "Do not treat this vehicle as safe to drive"
+  ]
+ },
+ {
+  "id": "Q22",
+  "type": "comparison",
+  "question": "What steps are recommended when P0301 remains after the ignition coil swap?",
+  "expected": "Inspect injector operation and wiring; if ignition and fuel checks do not identify the cause, perform a compression test and compare it with the manufacturer's specification.",
+  "source": "automotive_service_manual.txt",
+  "evidence": [
+   "inspect injector operation and wiring",
+   "perform a compression test"
+  ]
+ },
+ {
+  "id": "Q23",
+  "type": "comparison",
+  "question": "A technician sees an ABS warning and finds no visible damage to the sensor wire. What other checks does the document recommend?",
+  "expected": "Scan the ABS module and record the exact code, compare live wheel-speed data, inspect the sensor mounting area and tone ring/encoder for damage or contamination, and check wheel-bearing condition if indicated.",
+  "source": "automotive_service_manual.txt",
+  "evidence": [
+   "record the exact diagnostic trouble code",
+   "Compare live wheel-speed data",
+   "tone ring or magnetic encoder",
+   "Check wheel-bearing condition"
+  ]
+ }
+]

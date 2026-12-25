@@ -1,0 +1,205 @@
+RAG EVALUATION TEST PACK
+Synthetic Automotive Service Manual
+Document ID: ASM-204
+Version: 1.0
+Purpose: Test retrieval, grounded answering, multi-hop reasoning, and abstention.
+IMPORTANT: This is fictional test content created for RAG evaluation. It is not an actual vehicle manufacturer's service procedure.
+
+============================================================
+SECTION 1 — ENGINE MISFIRE DIAGNOSTICS
+============================================================
+
+1.1 Diagnostic Trouble Code P0301
+
+Code P0301 indicates that the engine control module has detected a misfire in cylinder 1. A misfire may cause rough idling, hesitation during acceleration, reduced fuel economy, or an illuminated malfunction indicator lamp.
+
+Possible causes include:
+- A worn or incorrectly gapped spark plug in cylinder 1.
+- A faulty ignition coil or damaged coil connector.
+- A fuel injector that is clogged or electrically faulty.
+- Low compression in cylinder 1.
+- An intake air leak affecting the cylinder.
+- Damaged wiring between the engine control module and the ignition or injector circuit.
+
+Recommended diagnostic sequence:
+1. Confirm the stored and pending diagnostic trouble codes using a compatible scan tool.
+2. Record freeze-frame data before clearing any codes.
+3. Inspect the cylinder 1 ignition coil connector and wiring for looseness, corrosion, or damage.
+4. Remove and inspect the cylinder 1 spark plug. Check for cracks, deposits, electrode wear, and the specified gap.
+5. If the service design permits, swap the cylinder 1 ignition coil with a different cylinder. Clear the code and perform the same operating conditions. If the misfire code moves to the other cylinder, the coil is a likely cause.
+6. If the code remains P0301, inspect injector operation and wiring.
+7. If ignition and fuel checks do not identify the cause, perform a compression test and compare the result with the manufacturer's specification.
+
+Do not replace the engine control module solely because P0301 is present. Verify power, ground, wiring, ignition, fuel, and mechanical condition first.
+
+1.2 Spark Plug Inspection
+
+A spark plug with heavy wet fuel deposits may indicate that fuel is entering the cylinder but is not being burned correctly. A dry, sooty deposit can be associated with an overly rich mixture or incomplete combustion. A cracked insulator requires replacement of the spark plug.
+
+The correct spark plug gap is vehicle- and engine-specific. This document does not define a universal gap value. Always use the specification for the exact engine variant.
+
+============================================================
+SECTION 2 — COOLING SYSTEM
+============================================================
+
+2.1 Engine Overheating
+
+An engine temperature warning may be caused by low coolant level, coolant leakage, a cooling fan fault, a stuck thermostat, a restricted radiator, or a water-pump problem.
+
+Initial checks:
+- Allow the engine to cool before inspecting the cooling system.
+- Check the coolant level in the designated reservoir.
+- Look for visible coolant leaks around hoses, radiator connections, the water pump, and the reservoir.
+- Inspect the cooling fan operation using the manufacturer's approved diagnostic procedure.
+- Check for diagnostic trouble codes related to coolant temperature or fan control.
+
+Never remove a pressurized cooling-system cap while the engine is hot. Hot coolant and steam can cause severe burns.
+
+2.2 Thermostat Function
+
+The thermostat regulates coolant flow between the engine and radiator. A thermostat stuck closed can restrict coolant circulation and contribute to overheating. A thermostat stuck open can cause slow warm-up and may reduce cabin-heater performance.
+
+A thermostat should be tested or replaced according to the vehicle manufacturer's procedure. This document does not specify an opening temperature.
+
+============================================================
+SECTION 3 — BRAKE SYSTEM
+============================================================
+
+3.1 Soft Brake Pedal
+
+A brake pedal that feels unusually soft or travels farther than normal may be associated with air in the hydraulic system, a fluid leak, a damaged flexible hose, or a master-cylinder fault.
+
+Inspection guidance:
+- Check the brake-fluid level.
+- Inspect the master cylinder, brake lines, hoses, calipers, and wheel cylinders for leakage.
+- If a leak is found, do not return the vehicle to service until the fault is repaired and the system is verified.
+- Brake bleeding must follow the manufacturer's sequence and procedure.
+- If the pedal remains soft after the prescribed bleeding procedure, continue diagnosis for hydraulic component faults.
+
+A vehicle with suspected brake-fluid leakage or inadequate braking must not be driven on public roads. Arrange safe recovery to a qualified repair facility.
+
+3.2 Brake Fluid
+
+Use only the brake-fluid specification printed on the reservoir cap or specified by the vehicle manufacturer. Do not mix fluids unless the manufacturer explicitly permits it. Brake fluid can damage painted surfaces; clean any spill using the manufacturer's recommended method.
+
+============================================================
+SECTION 4 — BATTERY AND STARTING SYSTEM
+============================================================
+
+4.1 Slow Cranking
+
+Slow engine cranking can result from a discharged battery, corroded battery terminals, a poor ground connection, excessive starter-motor resistance, or an engine mechanical issue.
+
+Diagnostic sequence:
+1. Inspect the battery case for damage or swelling.
+2. Check battery terminals for corrosion and secure connections.
+3. Inspect the battery ground cable and engine ground connection.
+4. Measure battery condition using an approved battery tester.
+5. If battery condition is acceptable, perform the manufacturer's voltage-drop tests on the positive and ground sides of the starter circuit.
+6. If the circuit passes the required tests, inspect the starter motor and investigate possible mechanical drag.
+
+This document does not provide a universal battery-voltage pass/fail threshold. Use the battery manufacturer's and vehicle manufacturer's specifications, taking temperature and battery type into account.
+
+4.2 No-Crank Condition
+
+If the dashboard powers on but the starter does not operate, possible causes include a weak battery, poor terminal connection, starter relay fault, starter-motor fault, park/neutral or clutch interlock issue, or damaged wiring.
+
+Check whether the vehicle recognizes the correct transmission or clutch position. Do not bypass a safety interlock as a repair.
+
+============================================================
+SECTION 5 — WIRING DIAGRAM AND CONNECTOR INSPECTION
+============================================================
+
+5.1 Electrical Connector Inspection
+
+Before disconnecting an electrical connector:
+- Switch the ignition off.
+- Follow the manufacturer's battery-disconnection and waiting-time procedure when working on circuits that require it.
+- Identify the connector using the correct wiring diagram and component location information.
+- Release the connector lock; do not pull on the wires.
+- Inspect terminals for corrosion, moisture, pushed-back pins, bent contacts, and damaged seals.
+- Confirm terminal tension using the approved terminal test tool. Do not force an oversized probe into a terminal.
+
+After reconnection, confirm that the connector lock is fully engaged and route the harness away from hot, sharp, or moving components.
+
+5.2 Circuit Continuity
+
+A continuity test can help identify an open circuit, but a continuity result alone does not prove that a circuit can carry its required load. Use the manufacturer's specified resistance and voltage-drop tests. Disconnect modules as directed before resistance testing to avoid damaging electronic components.
+
+============================================================
+SECTION 6 — WHEEL SPEED SENSOR FAULT
+============================================================
+
+6.1 ABS Warning and Wheel Speed Sensor
+
+An illuminated ABS warning may be associated with a wheel speed sensor fault, damaged sensor wiring, a contaminated or damaged tone ring/encoder, a wheel bearing issue, or a control-system fault.
+
+Diagnostic sequence:
+1. Scan the ABS control module and record the exact diagnostic trouble code.
+2. Compare live wheel-speed data from all wheels while following the approved test procedure.
+3. Inspect the affected sensor wiring and connector.
+4. Inspect the sensor mounting area and tone ring or magnetic encoder for damage or contamination.
+5. Check wheel-bearing condition if the diagnostic results indicate a possible bearing-related signal issue.
+6. Confirm the repair by clearing codes when appropriate and repeating the prescribed verification test.
+
+Do not assume that every ABS warning is caused by a failed wheel speed sensor. Diagnose the stored code and supporting live data first.
+
+============================================================
+SECTION 7 — SERVICE RECORDS AND MAINTENANCE
+============================================================
+
+7.1 Maintenance Record: Vehicle A
+
+Vehicle identifier: TEST-VEHICLE-A
+Odometer: 48,200 km
+Reported concern: Rough idle and intermittent hesitation.
+Stored code: P0301
+Work completed:
+- Freeze-frame data recorded.
+- Cylinder 1 coil connector found partially seated.
+- Connector terminals inspected; no visible corrosion or pin damage found.
+- Connector secured and harness routing checked.
+- Road test completed under the same general operating conditions.
+Verification: No returning P0301 code during the documented road test.
+Parts replaced: None.
+Technician note: If the concern returns, continue with spark plug, coil, injector, and compression checks described in Section 1.
+
+7.2 Maintenance Record: Vehicle B
+
+Vehicle identifier: TEST-VEHICLE-B
+Odometer: 72,650 km
+Reported concern: Engine temperature warning during slow traffic.
+Findings:
+- Coolant level below the minimum mark when the engine was cold.
+- Dried coolant residue observed near a radiator hose connection.
+- Cooling fan operated during the approved active test.
+Work completed:
+- Hose connection inspected and repaired according to the workshop procedure.
+- Cooling system pressure-tested; no visible leak observed during the documented test.
+- Coolant filled and air removed using the vehicle-specific procedure.
+Verification: Temperature remained within the normal indicated range during the documented verification drive.
+Parts replaced: Hose clamp.
+Technician note: Recheck coolant level when the engine is fully cold if the customer reports a recurring concern.
+
+7.3 Maintenance Record: Vehicle C
+
+Vehicle identifier: TEST-VEHICLE-C
+Odometer: 31,900 km
+Reported concern: Soft brake pedal.
+Findings:
+- Brake-fluid level below the minimum mark.
+- Fluid trace observed at the left rear flexible hose connection.
+Work completed: Vehicle removed from road use and transported to the workshop for repair. The hose and hydraulic system require repair and verification before the vehicle can be returned to service.
+Verification status: Not completed in this record.
+Parts replaced: None recorded.
+Technician note: Do not treat this vehicle as safe to drive based on this record.
+
+============================================================
+SECTION 8 — LIMITATIONS AND UNSPECIFIED INFORMATION
+============================================================
+
+This document does not identify a real manufacturer, model, model year, engine code, wiring pinout, torque specification, fluid capacity, spark plug gap, thermostat opening temperature, battery voltage threshold, or ABS sensor resistance value.
+
+When a question asks for one of these missing vehicle-specific values, the correct response is that the value is not provided in this document and must be obtained from the service information for the exact vehicle configuration.
+
+The procedures in this synthetic document are evaluation content, not a substitute for manufacturer service information, technician training, or workshop safety rules.
