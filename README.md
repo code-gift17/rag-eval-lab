@@ -37,9 +37,17 @@ The dataset (fictional service manual, 23 questions, 6 unanswerable) is in `data
 
 ## Results
 _Paste your own results, before and after each feature._
+| Chunking (hybrid+rerank) | hit@1 |
+|---|---|
+| 80 words | 0.41 |
+| 160 words | 0.59 |
+| Section-aware | 0.94 |
+
+17 answerable questions on one small synthetic manual, so treat as indicative.
 
 ## What failed and why
 _Write your own observations._
+
 
 ## Limitations
 - One small synthetic document, so differences of one or two questions are noise
